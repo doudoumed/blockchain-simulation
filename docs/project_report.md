@@ -1,3 +1,18 @@
+# Blockchain Simulation System
+
+---
+
+
+### Students:
+- **DOUDOU Mohamed**
+- **KHELAS Ouail**
+- **FERRANI Houssem**
+
+### Supervised by:
+**Dr. BOUKHARROU R.**
+
+---
+
 # Project Report: Blockchain Simulation System
 
 ## 1. Introduction
